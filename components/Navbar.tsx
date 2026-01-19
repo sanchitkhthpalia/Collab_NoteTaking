@@ -19,6 +19,11 @@ export default function Navbar() {
           </Link>
           <div className="flex items-center gap-2 sm:gap-3 flex-wrap justify-end">
             <ThemeToggle />
+            <Link href="/analytics">
+              <Button variant="light" size="sm" className="text-sm">
+                📊 Analytics
+              </Button>
+            </Link>
             <Link href="/">
               <Button variant="light" size="sm" className="text-sm">
                 All Notes
