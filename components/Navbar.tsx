@@ -13,7 +13,7 @@ export default function Navbar() {
         <div className="flex h-14 md:h-16 items-center justify-between gap-2">
           <Link href="/" className="flex items-center gap-2 min-w-0">
             <span className="text-xl md:text-2xl font-extrabold bg-gradient-to-r from-blue-600 to-violet-600 bg-clip-text text-transparent tracking-tight">
-              📝 BLOQ QUANTUM
+              CommitNotes
             </span>
             <span className="hidden sm:inline text-sm text-gray-600 dark:text-gray-400">Notes</span>
           </Link>

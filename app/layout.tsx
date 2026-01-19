@@ -6,7 +6,7 @@ import { Providers } from "./providers";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Collaborative Notes - BLOQ QUANTUM",
+  title: "Collaborative Notes - CommitNotes",
   description: "Real-time collaborative note-taking application",
 };
 

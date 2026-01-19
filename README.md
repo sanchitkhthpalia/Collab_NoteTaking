@@ -1,4 +1,4 @@
-# 📝 Collaborative Notes - BLOQ QUANTUM
+# 📝 Collaborative Notes - CommitNotes
 
 A modern, production-ready collaborative note-taking web application built with Next.js 14, NextUI, and TypeScript. Features real-time collaboration simulation via localStorage and comprehensive version history tracking.
 
@@ -43,7 +43,7 @@ A modern, production-ready collaborative note-taking web application built with 
 1. **Clone the repository**
    ```bash
    git clone <repository-url>
-   cd BLOQ_QUANTUM
+   cd commit-notes
    ```
 
 2. **Install dependencies**
@@ -69,7 +69,7 @@ npm start
 ## 📂 Project Structure
 
 ```
-BLOQ_QUANTUM/
+commit-notes/
 ├── app/                    # Next.js app directory
 │   ├── layout.tsx         # Root layout with providers
 │   ├── page.tsx           # Home page (notes list)
@@ -227,7 +227,7 @@ NEXT_PUBLIC_WS_URL=wss://ws.example.com
 
 ## 📝 License
 
-This project is part of the BLOQ QUANTUM assignment.
+This project is part of CommitNotes.
 
 ## 👨‍💻 Developer Notes
 
